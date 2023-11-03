@@ -1,0 +1,50 @@
+Each example in the repo is labeled with tags to organize them, group them and quickly explain their characteristics.
+The tags currently used for the examples are:
+
+### `INTERACTIVITY API`
+
+These examples show the use of the experimental [Interactivity API](https://make.wordpress.org/core/2023/03/30/proposal-the-interactivity-api-a-better-developer-experience-in-building-interactive-blocks/) in Blocks via the [`@wordpress/interactivity` package](https://github.com/WordPress/gutenberg/blob/trunk/packages/interactivity/README.md)
+
+### `INTERACTIVE BLOCK`
+
+These examples show how to add behaviour for the frontend in your blocks. This behaviour is usually applied on an extra file (defined with the [property `viewScript` of your `block.json`](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-metadata/#view-script)) that is loades only when the block is displayed in the frontend.
+
+### `CREATE BLOCK`
+
+These examples shows the result of using the [`create-block`](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-create-block/) tool with any of his variants or options.
+
+### `CREATE BLOCK TEMPLATE`
+
+These examples shows the result of using a template with the [`create-block`](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-create-block/) tool with any of his variants or options.
+
+### `NO BUILD`
+
+These examples shows block development that doesn't require a build process, mostly because they don't use ESNext or JSX syntax.
+
+### `NO BLOCK`
+
+These examples shows the development of a feature or behaviour for WordPress using gutenberg packages and React without the creation of a block.
+
+### `DYNAMIC RENDERING`
+
+These examples shows the so called [dynamic blocks](https://developer.wordpress.org/block-editor/getting-started/glossary/#block-dynamic-rendering).
+
+### `STATIC RENDERING`
+
+These examples shows the so called [static blocks](https://developer.wordpress.org/block-editor/getting-started/glossary/#block-static-rendering).
+
+### `GUTENBERG PLUGIN`
+
+These examples shows some experimentatal feature that require the latest version of the Gutenberg Plugin in order to work properly
+
+### `MINIMAL`
+
+These examples shows the most simple version of specific types of blocks 
+
+### `EXPERIMENTAL`
+
+These examples shows features that are experimental and not yet included in Core.
+
+### `MULTI BLOCK`
+
+These examples are plugins registering several blocks.
