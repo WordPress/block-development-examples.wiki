@@ -1,6 +1,4 @@
-# Conventions used for the examples in this repo
-
-> Check this [diagram](https://excalidraw.com/#json=apQs7adCZz7h45IayXAA5,k_i_h_XO_sixg7m1ev-2EA) for a visual guide of the conventions used in this repo for the examples
+> Check this [diagram](https://excalidraw.com/#json=apQs7adCZz7h45IayXAA5,k_i_h_XO_sixg7m1ev-2EA) for a visual guide of the **conventions used in this repo for the examples**
 
 > [!IMPORTANT]
 > The example `slug` should follow the convention `<plugin-slug>-<unique-code>`
