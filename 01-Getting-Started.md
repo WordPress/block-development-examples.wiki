@@ -32,4 +32,4 @@ To see the examples in action you have the following options:
 - Copy the plugins folders for the examples you're interested in under the `plugins` folder of your own WordPress installation.
 
 > **Note**
-> Check out the [**Development Guide**](https://github.com/wordpress-juanmaguitar/wp-block-development-examples/blob/trunk/DEVELOPMENT.md) for a more comprehensive look at working in this repository.
+> Check out the [**Development Guide**](https://github.com/wptrainingteam/wp-block-development-examples/wiki/05-Development) for a more comprehensive look at working in this repository.
