@@ -42,7 +42,7 @@ The script will take care of most of the modifications needed so your new exampl
 
 <details>
   <summary><em>See an example of running <code>npm run create-example:copy</code></em></summary>
-  <img src="./assets/cli/create-example-copy.gif">
+  <img src="https://github.com/wptrainingteam/wp-block-development-examples/blob/trunk/assets/cli/create-example-copy.gif">
 </details>
 
 ### Cloning an example from another repo
