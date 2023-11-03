@@ -26,8 +26,8 @@ To see the examples in action you have the following options:
 
 - Click on the Live Demo icon ![](/wordpress-juanmaguitar/wp-block-development-examples/raw/trunk/assets/icon-wp.svg) (from the [List of examples](#list-of-examples) table below) to see a [playground](https://developer.wordpress.org/playground/)-powered live demo of the example.
 - Use your own WordPress installation to install the plugin (that can be downloaded as a `.zip` from the 📦 icon of the example you're interested in the [List of examples](#list-of-examples) table below).
-- Run `npm run env:start` from the root folder to use [`wp-env`](DEVELOPMENT.md##wordpress-local-development-environment) to get a local development environment with ALL the examples (each example can be located by their ID)
-- Run `pnpm -- wp-env start` from any plugin folder to use [`wp-env`](DEVELOPMENT.md##wordpress-local-development-environment) to get a local development environment with that example
+- Run `npm run env:start` from the root folder to use [`wp-env`](https://github.com/wptrainingteam/wp-block-development-examples/wiki/05-Development#wordpress-local-development-environment) to get a local development environment with ALL the examples (each example can be located by their ID)
+- Run `pnpm -- wp-env start` from any plugin folder to use [`wp-env`](https://github.com/wptrainingteam/wp-block-development-examples/wiki/05-Development#wordpress-local-development-environment) to get a local development environment with that example
 - Run `npx @wp-now/wp-now start` from any plugin folder to use [`wp-now`](https://github.com/WordPress/playground-tools/tree/trunk/packages/wp-now) to quickly launch a WordPress installation with that specific plugin installed.
 - Copy the plugins folders for the examples you're interested in under the `plugins` folder of your own WordPress installation.
 

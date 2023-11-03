@@ -16,7 +16,4 @@ Having an ID per example allows this project to scale while keeping a good exper
 
 ## Filters in the monorepo
 
-...
-
-
-...
+Through `pmpm` we can filter commands for especific examples per ID as explained [here](https://github.com/wptrainingteam/wp-block-development-examples/wiki/05-Development#tool-filtering)
