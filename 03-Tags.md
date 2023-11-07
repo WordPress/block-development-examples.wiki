@@ -48,3 +48,13 @@ These examples shows features that are experimental and not yet included in Core
 ### `MULTI BLOCK`
 
 These examples are plugins registering several blocks.
+
+### `STYLES`
+
+These examples show how to add styles to a block
+
+### `SUPPORTS`
+
+Block Supports is the API that allows a block to declare support for certain features.
+
+These examples show how to to declare support for certain features via the [`supports` property](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-supports/) of `block.json`
