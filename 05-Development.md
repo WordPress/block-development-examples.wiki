@@ -76,56 +76,7 @@ pnpm install
 
 There is a set of predefined scripts you can run from the root with `npm run {script}` to manage the examples in this repo
 
-<details>
-  <summary>You can check the scripts available by doing <code>npm run</code> from the root</summary>
-
-```bash
-Lifecycle scripts included in monorepo@1.0.0:
-  start
-    pnpm -r run start
-  preinstall
-    npx only-allow pnpm
-
-available via `npm run-script`:
-  build
-    pnpm -r run build
-  plugin-zip
-    pnpm -r run plugin-zip
-  code:get
-    node ./bin/randomHexCode.js
-  env:start
-    npx wp-env start
-  env:start:debug
-    npx wp-env start --xdebug
-  env:update
-    npx wp-env start --update
-  env:restart
-    npx wp-env destroy && npx wp-env start --update
-  env:stop
-    npx wp-env stop
-  env:down
-    npx wp-env stop
-  env:destroy
-    npx wp-env destroy
-  env:logs
-    npx wp-env logs all
-  test:e2e
-    wp-scripts test-e2e
-  create-example
-    node ./bin/createGutenbergExample/index.js
-  get:hexcode
-    node ./bin/randomHexCode.js
-  table:update
-    node ./bin/updateTableMarkdown.js
-  zips:remove
-    rimraf --verbose ./plugins/*/@wp-block-development-examples
-  zips:move
-    copyfiles --verbose --flat './plugins/**/*.zip' zips
-  deploy
-    npm run build && npm run plugin-zip && make-dir zips && npm run zips:move && npm run zips:remove
-```
-
-</details>
+You can check the scripts available by doing `npm run` from the root or by checking the `scripts` property of `package.json`
 
 ### Tool Filtering
 
