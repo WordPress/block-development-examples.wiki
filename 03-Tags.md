@@ -55,6 +55,10 @@ These examples show how to add styles to a block
 
 ### `SUPPORTS`
 
-Block Supports is the API that allows a block to declare support for certain features.
-
 These examples show how to to declare support for certain features via the [`supports` property](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-supports/) of `block.json`
+
+### `META`
+
+These examples how to [make use of the custom meta boxes of an entity from a block](https://developer.wordpress.org/block-editor/how-to-guides/metabox/)
+
+The [More info Creating a custom block that stores post meta](https://developer.wordpress.org/news/2023/03/creating-a-custom-block-that-stores-post-meta/) blog post of the [Developer Blog](https://developer.wordpress.org/news) is an interesting read about this.
