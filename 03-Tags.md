@@ -27,11 +27,11 @@ These examples shows the development of a feature or behaviour for WordPress usi
 
 ### `DYNAMIC RENDERING`
 
-These examples shows the so called [dynamic blocks](https://developer.wordpress.org/block-editor/getting-started/glossary/#block-dynamic-rendering).
+These examples shows the so called [dynamic blocks](https://developer.wordpress.org/block-editor/getting-started/glossary/#dynamic-block).
 
 ### `STATIC RENDERING`
 
-These examples shows the so called [static blocks](https://developer.wordpress.org/block-editor/getting-started/glossary/#block-static-rendering).
+These examples shows the so called [static blocks](https://developer.wordpress.org/block-editor/getting-started/glossary/#static-block).
 
 ### `GUTENBERG PLUGIN`
 
