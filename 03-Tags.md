@@ -62,3 +62,7 @@ These examples show how to to declare support for certain features via the [`sup
 These examples how to [make use of the custom meta boxes of an entity from a block](https://developer.wordpress.org/block-editor/how-to-guides/metabox/)
 
 The [More info Creating a custom block that stores post meta](https://developer.wordpress.org/news/2023/03/creating-a-custom-block-that-stores-post-meta/) blog post of the [Developer Blog](https://developer.wordpress.org/news) is an interesting read about this.
+
+### `SLOTFILL`
+
+These examples use [Slot and Fill](https://developer.wordpress.org/block-editor/reference-guides/components/slot-fill/) components which enable developers to render elsewhere in a React element tree, a pattern often referred to as “portal” rendering. 
