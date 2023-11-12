@@ -31,7 +31,7 @@ The way to manage the first two steps will be different depending on the context
 
 The quickest way to have access to all the examples is clone this repository and check out the examples locally.
 
-> **Note**
+> **Warning**
 > Check out first the [**Prerequisites**](https://github.com/WordPress/block-development-examples/wiki/01-Getting-Started#prerequisites) of this repo
 
 Check the [05 Development > Repo Commands > Dependencies](https://github.com/WordPress/block-development-examples/wiki/05-Development#dependencies) instructions for this repo to install the dependencies of this example.
