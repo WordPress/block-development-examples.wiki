@@ -17,7 +17,7 @@ The examples using `ESNext` or `JSX` need to run a [Build process](https://githu
 
 There are some examples in this repo that doesn't use ESNext or JSX Syntax so they don't need to run   any build process. These examples are labeled with the tag `NO-BUILD`
 
-## Start Guide for each example
+## Start Guide for local development with the examples
 
 The examples in this repo require these three steps to see them in action:
 
@@ -55,4 +55,5 @@ At this point you should be able to insert the custom blocks into any post (afte
 
 You can also run `npm start` from this folder to generate a development mode "build" version everytime a change in the code is detected (saved) inside this folder.
 
-
+> **Note**
+> Check the [Development](https://github.com/WordPress/block-development-examples/wiki/05-Development) guidelines for this repo.
