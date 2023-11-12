@@ -38,7 +38,11 @@ Check the [05 Development > Repo Commands > Dependencies](https://github.com/Wor
 
 Once the depencies are installed (a `node_modules` folder should have been created), [launch the build process](https://github.com/WordPress/block-development-examples/wiki/05-Development#build-process) to get the final version of the block that can be used in WordPress. 
 
-Check the [WordPress Local Development Environment](https://github.com/WordPress/block-development-examples/wiki/05-Development#wordpress-local-development-environment) to learn how to quickly get your local WordPress installation to see this example.
+At [WordPress Local Development Environment](https://github.com/WordPress/block-development-examples/wiki/05-Development#wordpress-local-development-environment) you can learn how to quickly get your local WordPress installation to see this example.
+
+> **Note**
+> Get more tips for working locally with the examples within this repo at the [Development](https://github.com/WordPress/block-development-examples/wiki/05-Development) section in the WIKI.
+
 
 ### As an isolated example on your own WordPress installation
 
@@ -54,6 +58,3 @@ If you do that, you'll need to do the following
 At this point you should be able to insert the custom blocks into any post (after activating the plugin) of your WordPress installation, and see how it behaves in the frontend when published.
 
 You can also run `npm start` from this folder to generate a development mode "build" version everytime a change in the code is detected (saved) inside this folder.
-
-> **Note**
-> Check the [Development](https://github.com/WordPress/block-development-examples/wiki/05-Development) guidelines for this repo.
