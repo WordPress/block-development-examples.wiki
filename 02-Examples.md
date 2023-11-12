@@ -27,13 +27,12 @@ The examples in this repo require these three steps to see them in action:
 
 The way to manage the first two steps will be different depending on the context you're using this example.
 
-> **Note**
-> At the [WIKI of this repo](https://github.com/WordPress/block-development-examples/wiki) you have the documentation for the examples on this repo
-
-
 ### As an example inside this monorepo
 
 The quickest way to have access to all the examples is clone this repository and check out the examples locally.
+
+> **Note**
+> Check out first the [**Prerequisites**](https://github.com/WordPress/block-development-examples/wiki/01-Getting-Started#prerequisites) of this repo
 
 Check the [05 Development > Repo Commands > Dependencies](https://github.com/WordPress/block-development-examples/wiki/05-Development#dependencies) instructions for this repo to install the dependencies of this example.
 
