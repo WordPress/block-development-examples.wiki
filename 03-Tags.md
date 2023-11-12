@@ -1,6 +1,10 @@
 Each example in the repo is labeled with tags to organize them, group them and quickly explain their characteristics.
 The tags currently used for the examples are:
 
+### `FEATURED`
+
+These examples are featured because they are considered especially good for learning about block development or because they show how a highlighted feature is implemented.
+
 ### `INTERACTIVITY API`
 
 These examples show the use of the experimental [Interactivity API](https://make.wordpress.org/core/2023/03/30/proposal-the-interactivity-api-a-better-developer-experience-in-building-interactive-blocks/) in Blocks via the [`@wordpress/interactivity` package](https://github.com/WordPress/gutenberg/blob/trunk/packages/interactivity/README.md)
