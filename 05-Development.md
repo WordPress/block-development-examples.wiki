@@ -1,6 +1,6 @@
 This document aims to provide as much context as possible to aid in the development with the examples in this monorepo.
 
-Please refer to [the Getting Started section of the WIKI](https://github.com/WordPress/block-development-examples/wiki/01-Getting-Started) for a general-purpose guide on getting started. The rest of this document will assume that you've installed all of the prerequisites and setup described there.
+Please refer to [the Getting Started section of the Wiki](https://github.com/WordPress/block-development-examples/wiki/01-Getting-Started) for a general-purpose guide on getting started. The rest of this document will assume that you've installed all of the prerequisites and setup described there.
 
 ## Table of Contents
 
