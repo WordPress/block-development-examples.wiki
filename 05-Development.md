@@ -100,7 +100,7 @@ pnpm run --filter='*1b8c51' test:e2e
 pnpm run --filter='[HEAD^1]' build
 ```
 
-### Coding Standards
+## Coding Standards
 
 The examples in this repository follow the [WordPress Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/) and any new examples or updates to existing ones are required to adhere to these standards as well.
 
@@ -109,7 +109,7 @@ To make this process as seamless as possible, this repository provides all of th
 * [Eslint](https://www.npmjs.com/package/@wordpress/eslint-plugin) and [Prettier](https://www.npmjs.com/package/@wordpress/prettier-config) configurations as provided by the `@wordpress/scripts` pacakage
 * [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) with [WPCS](https://github.com/WordPress/WordPress-Coding-Standards)
 
-#### Local Development
+### Local Development
 When developing locally, the following commands are available to manually lint PHP, JS and CSS respectively:
 
 ```json
@@ -119,6 +119,6 @@ When developing locally, the following commands are available to manually lint P
 ```
 Additionally, there is a pre-commit hook in place provided by [Husky](https://www.npmjs.com/package/husky) that will lint any code to be committed automatically and block commits until the test are passed.
 
-#### Remote
+### Remote
 When a new PR is created or merged into `trunk`, there is an action in place to lint all the code to ensure that there are no issues.
 
