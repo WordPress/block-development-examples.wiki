@@ -23,7 +23,7 @@ Check this [diagram](https://excalidraw.com/#json=apQs7adCZz7h45IayXAA5,k_i_h_XO
         }
 ```
 
--   On **`<plugin-folder>/index.php`** the `Plugin Name` should follow the convention: `WP Block Development Examples` - `<example-name-including-unique-code>`
+-   On **`<plugin-folder>/index.php`** the `Plugin Name` should follow the convention: `Block Development Examples` - `<example-name-including-unique-code>`
     -   Ex `Plugin Name:  WP Block Development Examples - Non Block React WP Data 56d6f3`
 -   On **`<plugin-folder>/src/block.json`**
     -   [ ] **`name`** should follow the convention `wp-block-development-examples/<slug>`
