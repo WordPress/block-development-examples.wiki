@@ -112,12 +112,11 @@ To make this process as seamless as possible, this repository provides all of th
 ### Local Development
 When developing locally, the following commands are available to manually lint PHP, JS and CSS respectively:
 
-```json
-"lint:php": "composer run lint",
-"lint:js": "wp-scripts lint-js",
-"lint:css": "wp-scripts lint-style",
-"lint:php": "composer run lint",
-```
+* `npm run lint:php`
+* `npm run lint:js`
+* `npm run lint:css`
+* `npm run lint:php`
+
 Additionally, there is a pre-commit hook in place provided by [Husky](https://www.npmjs.com/package/husky) that will lint any code to be committed automatically and block commits until the test are passed.
 
 #### Formatting commands
