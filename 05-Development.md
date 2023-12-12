@@ -116,8 +116,14 @@ When developing locally, the following commands are available to manually lint P
 "lint:php": "composer run lint",
 "lint:js": "wp-scripts lint-js",
 "lint:css": "wp-scripts lint-style",
+"lint:php": "composer run lint",
 ```
 Additionally, there is a pre-commit hook in place provided by [Husky](https://www.npmjs.com/package/husky) that will lint any code to be committed automatically and block commits until the test are passed.
+
+#### Formatting commands
+Some linting errors are fixable using automated tools.
+You can run the following commands to attempt to fix them **Note that some errors may need to be manually fixed**: 
+* `npm run format:php` - will attempt to fix linting errors in PHP using phpcbf. 
 
 ### Remote
 When a new PR is created or merged into `trunk`, there is an action in place to lint all the code to ensure that there are no issues.
