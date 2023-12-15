@@ -10,12 +10,12 @@ The examples in this repo are listed in the following table:
 
 Most of the examples in this repo are blocks for the Block Editor and their code use [ESNext](https://developer.wordpress.org/block-editor/how-to-guides/javascript/esnext-js/) + [JSX](https://legacy.reactjs.org/docs/introducing-jsx.html) Syntax (as it's a general recommendation)
 
-Most of the examples in this repo showcase a specific type of block that can be used in the Block Editor. Those examples that doesn't specifically register a block for the Block Editor are labelled with the tag `NO-BLOCK`.
+Most of the examples in this repo showcase a specific type of block that can be used in the Block Editor. Those examples that don't specifically register a block for the Block Editor are labelled with the tag `NO-BLOCK`.
 
 The examples using `ESNext` or `JSX` need to run a [Build process](https://github.com/wptrainingteam/wp-block-development-examples/wiki/05-Development#build-process) to get the final version of the block ready to use.
 
 
-There are some examples in this repo that doesn't use ESNext or JSX Syntax so they don't need to run   any build process. These examples are labeled with the tag `NO-BUILD`
+There are some examples in this repo that do not use ESNext or JSX Syntax and ergo don't need to run any build process. These examples are labelled with the tag `NO-BUILD`
 
 ## Start Guide for local development with the examples
 
@@ -29,32 +29,32 @@ The way to manage the first two steps will be different depending on the context
 
 ### As an example inside this monorepo
 
-The quickest way to have access to all the examples is clone this repository and check out the examples locally.
+The quickest way to have access to all the examples is to clone this repository and to check out the examples locally
 
 > **Warning**
 > Check out first the [**Prerequisites**](https://github.com/WordPress/block-development-examples/wiki/01-Getting-Started#prerequisites) of this repo
 
 Check the [05 Development > Repo Commands > Dependencies](https://github.com/WordPress/block-development-examples/wiki/05-Development#dependencies) instructions for this repo to install the dependencies of this example.
 
-Once the depencies are installed (a `node_modules` folder should have been created), [launch the build process](https://github.com/WordPress/block-development-examples/wiki/05-Development#build-process) to get the final version of the block that can be used in WordPress. 
+Once the dependencies are installed (a `node_modules` folder should have been created), [launch the build process](https://github.com/WordPress/block-development-examples/wiki/05-Development#build-process) to get the final version of the block that can be used in WordPress. 
 
 At [WordPress Local Development Environment](https://github.com/WordPress/block-development-examples/wiki/05-Development#wordpress-local-development-environment) you can learn how to quickly get your local WordPress installation to see this example.
 
 > **Note**
-> Get more tips for working locally with the examples within this repo at the [Development](https://github.com/WordPress/block-development-examples/wiki/05-Development) section in the WIKI.
+> Get more tips for working locally with the examples within this repo at the [Development](https://github.com/WordPress/block-development-examples/wiki/05-Development) section in the Wiki.
 
 
 ### As an isolated example on your own WordPress installation
 
-If you have a local WordPress installation already running, you can also put the plugin folders of the examples you're interested in (by copying and pasting, from the zips...) inside the `plugins` folder of that installation and check the examples there.
+If you have a local WordPress installation already running, you can also place the plugin folders of the examples you're interested in (by copying and pasting, from the zips, etc.) inside the `plugins` folder of that installation and check the examples there.
 
-If you do that, you'll need to do the following
+For that, you'll need to do the following
 
 - Remove any `node_modules` folder inside this folder
 - Run `npm install` to install the dependencies
 - Run `npm build` to generate the "build" version of the blocks
 - Activate the plugin in your own WordPress installation
 
-At this point you should be able to insert the custom blocks into any post (after activating the plugin) of your WordPress installation, and see how it behaves in the frontend when published.
+At this point, you should be able to insert the custom blocks into any post (after activating the plugin) of your WordPress installation, and see how it behaves in the frontend when published.
 
-You can also run `npm start` from this folder to generate a development mode "build" version everytime a change in the code is detected (saved) inside this folder.
+You can also run `npm start` from this folder to generate a development mode "build" version every time a change in the code is detected (saved) inside this folder.
