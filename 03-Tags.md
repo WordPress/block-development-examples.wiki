@@ -70,3 +70,11 @@ The [More info Creating a custom block that stores post meta](https://developer.
 ### `SLOTFILL`
 
 These examples use [Slot and Fill](https://developer.wordpress.org/block-editor/reference-guides/components/slot-fill/) components which enable developers to render elsewhere in a React element tree, a pattern often referred to as “portal” rendering. 
+
+### `ATTRIBUTES`
+
+These examples show blocks with attributes defined and how they're used wether for static or dynamic rendering
+
+### `BLOCK TOOLBAR`
+
+These examples show how to add custom controls to the Block Toolbar that appears when the block is selected
