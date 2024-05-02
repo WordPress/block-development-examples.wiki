@@ -31,5 +31,5 @@ To see the examples in action you have the following options:
 - Run `npx @wp-now/wp-now start` from any plugin folder to use [`wp-now`](https://github.com/WordPress/playground-tools/tree/trunk/packages/wp-now) to quickly launch a WordPress installation with that specific plugin installed.
 - Copy the plugins folders for the examples you're interested in under the `plugins` folder of your own WordPress installation.
 
-> **Note**
+> [!NOTE]
 > Check out the [**Development Guide**](https://github.com/wptrainingteam/wp-block-development-examples/wiki/05-Development) for a more comprehensive look at working in this repository.
