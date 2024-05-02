@@ -7,7 +7,7 @@ This `wp-block-development-examples` repo is a monorepo multipackage because it 
 
 ## Quick Start Guide with the repo
 
-After [cloning this repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) and entering into this projects's folder (`cd wp-block-development-examples`), do the following from the root of the project:
+After [cloning this repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) and entering into this project's folder (`cd wp-block-development-examples`), do the following from the root of the project:
 
 ```bash
 # Set your Node version to the right one for this project (as defined on .nvmrc)
@@ -22,7 +22,7 @@ At this point you are now ready to begin developing and testing the examples.
 
 ### See the examples in action
 
-To see the examples in action you have the following options:
+To see the examples in action, you have the following options:
 
 - Click on the Live Demo icon ![](/wordpress-juanmaguitar/wp-block-development-examples/raw/trunk/assets/icon-wp.svg) (from the [List of examples](#list-of-examples) table below) to see a [playground](https://developer.wordpress.org/playground/)-powered live demo of the example.
 - Use your own WordPress installation to install the plugin (that can be downloaded as a `.zip` from the 📦 icon of the example you're interested in the [List of examples](#list-of-examples) table below).
