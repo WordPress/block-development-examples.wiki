@@ -2,15 +2,6 @@ This document aims to provide as much context as possible to aid in the developm
 
 Please refer to [the Getting Started section of the Wiki](https://github.com/WordPress/block-development-examples/wiki/01-Getting-Started) for a general-purpose guide on getting started. The rest of this document will assume that you've installed all the prerequisites and setup described there.
 
-## Table of Contents
-
-- [WordPress Local Development Environment](#wordpress-local-development-environment)
-- [Build process](#build-process)
-- [Repo Commands](#repo-commands)
-  - [Dependencies](#dependencies)
-  - [Scripts](#scripts)
-  - [Tool Filtering](#tool-filtering)
-
 ## WordPress Local Development Environment
 
 This project recommends using [`wp-env`](https://developer.wordpress.org/block-editor/getting-started/devenv/get-started-with-wp-env/) to create a local development environment.
