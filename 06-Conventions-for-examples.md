@@ -6,23 +6,21 @@ The most important thing about each example is that they are unique. As more and
 
 Furthermore, when you see `<slug>` mentioned in this guide, it refers to `<plugin-slug>-<unique-code>`. For example, a plugin that might normally have the slug `my-example-plugin` would become something like `my-example-plugin-64756b`. 
 
-## Required conventions for each example
+## Example conventions
 
 ### General setup
 
--   Each plugin example must have its own `<unique-code>`
-    -   Get it by running `npm run get:hexcode` from the root of the project
--   The plugin folder name (`<plugin-folder>`) should be the `<slug>`
-    -   For example `block-dynamic-rendering-64756b`
+- All examples are plugins and they are placed in this repository's [`plugins`](https://github.com/WordPress/block-development-examples/tree/trunk/plugins) folder.  
+- Each plugin example must have its own `<unique-code>`. You can generate this code by running `npm run get:hexcode` from the root of the project.
+-  The plugin folder name (`<plugin-folder>`) should be the `<slug>`. For example, `my-example-plugin-64756b`.
 
-### package.json
--   On **`<plugin-folder>/package.json`**
-    -   [ ] **`name`** should follow the convention `@wp-block-development-examples/<slug>`
-        -   Ex: `"name": "@wp-block-development-examples/block-static-rendering-b16608"`
-    -   [ ] **`files`** property should be set to `*`
-        -   Ex: `"files": [ "*" ]`
-    -   [ ] **`scripts`**
-        -   It should have, at least, the following [scripts](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-scripts/) defined:
+### `package.json`
+
+Start by ensuring the example's `package.json` file adheres to the following conventions.
+ 
+- **`name`**: should follow the convention `@wp-block-development-examples/<slug>`. For example, `"name": "@wp-block-development-examples/my-example-plugin-64756b"`.
+- **`files`**: This property should be set to `*`. For example, `"files": [ "*" ]`.
+- **`scripts`**: It should have, at least, the following [scripts](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-scripts/) defined:
 
 ```
         "scripts": {
@@ -32,41 +30,35 @@ Furthermore, when you see `<slug>` mentioned in this guide, it refers to `<plugi
         }
 ```
 
-### index.php
+### `index.php` (or main plugin file)
 
--   On **`<plugin-folder>/index.php`** the `Plugin Name` should follow the convention: `Block Development Examples` - `<example-name-including-unique-code>`
-    -   Ex `Plugin Name:  WP Block Development Examples - Non Block React WP Data 56d6f3`
+If you use the automated methods of scaffolding an example, the main plugin file will be `index.php`. However, you can modify this file name as needed.
 
-### block.json
+- In the plugin header comment, the `Plugin Name:` value should follow the convention: `Block Development Examples - <example-name> <unique-code>`. For example, `Plugin Name:  Block Development Examples - My Example Plugin 64756b`.
 
--   On **`<plugin-folder>/src/block.json`**
-    -   [ ] **`name`** should follow the convention `block-development-examples/<slug>`
-        -   Make sure the block registered at `index.js` is the same
-            -   Ex `block.json`: `"name": "block-development-examples/block-static-rendering-b16608"`
-            -   Ex `index.js`: `registerBlockType( 'block-development-examples/block-static-rendering-b16608',...`
-    -   [ ] (optional) If **`textdomain`**, it should be `block-development-examples`
-        -   Ex: `"textdomain": "block-development-examples"`
-    -   [ ] **`keywords`** should include, at least, the `<unique-code>`
-        -   Ex: `"keywords": [ "64756b"]`
+### `block.json`
+
+- **`name`**: This property should follow the convention `block-development-examples/<slug>`. Make sure the block registered at `index.js` uses the same name. For example:
+  - `block.json`: `"name": "block-development-examples/my-example-plugin-64756b"`
+  - `index.js`: `registerBlockType( 'block-development-examples/my-example-plugin-64756b',...`
+- **`textdomain`**: If an example includes the `textdomain` property, it should be set to `block-development-examples`.
+- **`keywords`**: This property should at least include the `<unique-code>`, which allows users to easily search for blocks in the Inserter by the unique ID. For example, `"keywords": [ "64756b"]`.
 
 ### Block styles (CSS)
 
--   [ ] Block CSS class should follow the convention `.wp-block-block-development-examples-<slug>`
-    -   Ex: `.wp-block-block-development-examples-editable-block-1b8c51`
+Block CSS classes should follow the convention `.wp-block-block-development-examples-<slug>`. For example, `.wp-block-block-development-examples-my-example-plugin-64756b`
 
-### Repository-specific conventions
+## Repository-specific conventions
 
--   On **`<root-folder>/.wp-env.json`**
-    -   [ ] The local path of the plugin/example (starting from root) should be included in the array `"plugins"`
-        -   Ex: `"./plugins/basic-block-3df23d"`
--   On **`data/example.json`**
-    -   [ ] Should have an object (in the array) representing your example with the following info: `slug`, `description` & `tags`. The `tags` property should contain an array of tags "slugs" existing in `data/tags.json`
-        -   Ex:
+After a new example has been added to the `plugins` folder, you need to ensure it works and displays properly in this repository. 
+
+-   **[`.wp-env.json`](https://github.com/WordPress/block-development-examples/blob/trunk/.wp-env.json)**: The local path of each example plugin (starting from root) should be included in the array `"plugins"` in the `.wp-env.json` file. For example, `"./plugins/my-example-plugin-64756b"`.
+-   **[`_data/example.json`](https://github.com/WordPress/block-development-examples/blob/trunk/_data/examples.json)**: Each example needs to be added to the `example.json` file in the `_data` folder. Examples are represented as objects with the following properties: `slug,` `description`, `tags`. The `tags` property should contain an array of tags from the available list in [`_data/tags.json`](https://github.com/WordPress/block-development-examples/blob/trunk/_data/tags.json). Here's an example:
 
 ```
 {
-    "slug": "minimal-block-no-build-e621a6",
-    "description": "Minimal Gutenberg Block (No Build)",
+    "slug": "my-example-plugin-64756b",
+    "description": "My Example Block",
     "tags": [
       "minimal",
       "no-build"
@@ -74,11 +66,9 @@ Furthermore, when you see `<slug>` mentioned in this guide, it refers to `<plugi
   }
 ```
 
--   On **`<root-folder>/README.md`**
-    -   [ ] Add a new row with the plugin/example info. You can do so by running `npm run table:update`
-        -   Ex: `npm run table:update`
+-  **`README.md`**: After a new example is added, you need to add a new row with the plugin/example information. You can do so by running `npm run table:update`.
 
-After ensuring these changes a new install of dependencies and build should be run from the root of the project
+After ensuring all of these conventions have been applied, reinstall the project's dependencies and generate a fresh build from the root of the project.
 
 ```
 pnpm i
