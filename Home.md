@@ -1,4 +1,4 @@
-Welcome to the wp-block-development-examples wiki!
+Welcome to the Block Development Examples wiki.
 
 1. **[Getting Started](https://github.com/wptrainingteam/wp-block-development-examples/wiki/01-Getting-Started)**
 2. **[Examples](https://github.com/wptrainingteam/wp-block-development-examples/wiki/02-Examples)**
