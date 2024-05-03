@@ -68,7 +68,7 @@ After a new example has been added to the `plugins` folder, you need to ensure i
 
 -  **`README.md`**: After a new example is added, you need to add a new row with the plugin/example information. You can do so by running `npm run table:update`.
 
-After ensuring all of these conventions have been applied, reinstall the project's dependencies and generate a fresh build from the root of the project.
+After ensuring all of these conventions have been applied, reinstall dependencies and generate a fresh build from the root of the project.
 
 ```
 pnpm i
