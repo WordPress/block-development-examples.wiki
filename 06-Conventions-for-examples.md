@@ -1,12 +1,21 @@
-Check this [diagram](https://excalidraw.com/#json=apQs7adCZz7h45IayXAA5,k_i_h_XO_sixg7m1ev-2EA) for a visual guide of the conventions used in this repo for the examples.
+Specific conventions have been established for the examples in this repository to ensure the repository as a whole is scalable and maintainable. This guide details those conventions, and you can check out this [diagram](https://excalidraw.com/#json=apQs7adCZz7h45IayXAA5,k_i_h_XO_sixg7m1ev-2EA) for a visual representation.
 
-> [!IMPORTANT]
-> The example `slug` should follow the convention `<plugin-slug>-<unique-code>`
+## Each example is unique
 
--   [ ] Each plugin has its own `<unique-code>`
+The most important thing about each example is that they are unique. As more and more examples are added over time, some may have similar names. Therefore, uniqueness is [enforced using a hexcode](https://github.com/WordPress/block-development-examples/wiki/04-Why-an-ID-for-every-example%3F) that acts as the example's ID, which will be referred to as `<unique-code>` in this guide.
+
+Furthermore, when you see `<slug>` mentioned in this guide, it refers to `<plugin-slug>-<unique-code>`. For example, a plugin that might normally have the slug `my-example-plugin` would become something like `my-example-plugin-64756b`. 
+
+## Required conventions for each example
+
+### General setup
+
+-   Each plugin example must have its own `<unique-code>`
     -   Get it by running `npm run get:hexcode` from the root of the project
--   [ ] Plugin **folder name** should be the `<slug>`
-    -   Ex: `block-dynamic-rendering-64756b`
+-   The plugin folder name (`<plugin-folder>`) should be the `<slug>`
+    -   For example `block-dynamic-rendering-64756b`
+
+### package.json
 -   On **`<plugin-folder>/package.json`**
     -   [ ] **`name`** should follow the convention `@wp-block-development-examples/<slug>`
         -   Ex: `"name": "@wp-block-development-examples/block-static-rendering-b16608"`
@@ -23,8 +32,13 @@ Check this [diagram](https://excalidraw.com/#json=apQs7adCZz7h45IayXAA5,k_i_h_XO
         }
 ```
 
+### index.php
+
 -   On **`<plugin-folder>/index.php`** the `Plugin Name` should follow the convention: `Block Development Examples` - `<example-name-including-unique-code>`
     -   Ex `Plugin Name:  WP Block Development Examples - Non Block React WP Data 56d6f3`
+
+### block.json
+
 -   On **`<plugin-folder>/src/block.json`**
     -   [ ] **`name`** should follow the convention `block-development-examples/<slug>`
         -   Make sure the block registered at `index.js` is the same
@@ -34,8 +48,14 @@ Check this [diagram](https://excalidraw.com/#json=apQs7adCZz7h45IayXAA5,k_i_h_XO
         -   Ex: `"textdomain": "block-development-examples"`
     -   [ ] **`keywords`** should include, at least, the `<unique-code>`
         -   Ex: `"keywords": [ "64756b"]`
+
+### Block styles (CSS)
+
 -   [ ] Block CSS class should follow the convention `.wp-block-block-development-examples-<slug>`
     -   Ex: `.wp-block-block-development-examples-editable-block-1b8c51`
+
+### Repository-specific conventions
+
 -   On **`<root-folder>/.wp-env.json`**
     -   [ ] The local path of the plugin/example (starting from root) should be included in the array `"plugins"`
         -   Ex: `"./plugins/basic-block-3df23d"`
