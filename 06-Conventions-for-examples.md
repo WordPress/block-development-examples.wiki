@@ -32,7 +32,7 @@ Start by ensuring the example's `package.json` file adheres to the following con
 
 ### `index.php` (or main plugin file)
 
-If you use the automated methods of scaffolding an example, the main plugin file will be `index.php`. However, you can modify this file name as needed.
+If you use the [automated methods](https://github.com/WordPress/block-development-examples/wiki/07-Adding-new-examples) of scaffolding an example, the main plugin file will be `index.php`. However, you can modify this file name as needed.
 
 - In the plugin header comment, the `Plugin Name:` value should follow the convention: `Block Development Examples - <example-name> <unique-code>`. For example, `Plugin Name:  Block Development Examples - My Example Plugin 64756b`.
 
