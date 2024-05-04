@@ -1,4 +1,4 @@
-Specific conventions have been established for the examples in this repository to ensure the repository as a whole is scalable and maintainable. This guide details those conventions, and you can check out this [diagram](https://excalidraw.com/#json=apQs7adCZz7h45IayXAA5,k_i_h_XO_sixg7m1ev-2EA) for a visual representation.
+Specific conventions have been established for the examples in this repository to ensure the repository as a whole is scalable and maintainable. This guide details those conventions, and you can check out this [diagram](https://excalidraw.com/#json=YE8m1FtHjuWfA9Hpga_mg,JjSiDFWHENEHOvYqzWmNqQ) for a visual representation.
 
 ## Each example is unique
 
