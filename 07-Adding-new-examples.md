@@ -25,7 +25,7 @@ npm run create-example:new -- my-great-example --variant dynamic
 
 This repository offers a script to create a new example using any existing example as a template.
 
-1. Run `npm run create-example`
+1. Run `npm run create-example:copy`
 1. Choose the example you want to use as a template for your new example
 1. Add a meaningful name for your example
 1. Add a description for your example
