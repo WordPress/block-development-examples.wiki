@@ -78,6 +78,9 @@ If you are interested in running a specific command against a single plugin, pac
 Here are some examples of the ways you can use pnpm commands:
 
 ```bash
+# Start minimal-block-ca6eda
+pnpm run --filter='*ca6eda' start
+
 # Build minimal-block-ca6eda
 pnpm run --filter='*ca6eda' build
 
