@@ -36,7 +36,7 @@ The quickest way to have access to all the examples is to clone this repository 
 
 Check the [05 Development > Repo Commands > Dependencies](https://github.com/WordPress/block-development-examples/wiki/05-Development#dependencies) instructions for this repo to install the dependencies of this example.
 
-Once the dependencies are installed (a `node_modules` folder should have been created), [launch the build process](https://github.com/WordPress/block-development-examples/wiki/[05-Development](https://github.com/WordPress/block-development-examples/wiki/05-Local-Development-Guide)#build-process) to get the final version of the block that can be used in WordPress. 
+Once the dependencies are installed (a `node_modules` folder should have been created), [launch the build process](https://github.com/WordPress/block-development-examples/wiki/05-Local-Development-Guide#build-process) to get the final version of the block that can be used in WordPress. 
 
 At [WordPress Local Development Environment](https://github.com/WordPress/block-development-examples/wiki/05-Local-Development-Guide#wordpress-local-development-environment), you can learn how to quickly get your local WordPress installation to see this example.
 
