@@ -29,6 +29,13 @@ Start by ensuring the example's `package.json` file adheres to the following con
             "start": "wp-scripts start"
         }
 ```
+- **`devDependencies`**: It should have, at least, `@wordpress/scripts` as a dependency for development:
+
+```
+"devDependencies": {
+  "@wordpress/scripts": "^27.8.0"
+}
+```
 
 ### `index.php` (or main plugin file)
 
