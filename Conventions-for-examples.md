@@ -51,6 +51,9 @@ Block CSS classes should follow the convention `.wp-block-block-development-exam
 
 ## Repository-specific conventions
 
+> [!IMPORTANT]
+> It's important to add any new example to `_data/examples.json` so it can also be added to the main table automatically through `npm run table:update` scripts and to the app at https://wordpress.github.io/block-development-examples/
+
 After a new example has been added to the `plugins` folder, you need to ensure it works and displays properly in this repository.
 
 - **[`.wp-env.json`](https://github.com/WordPress/block-development-examples/blob/trunk/.wp-env.json)**: The local path of each example plugin (starting from root) should be included in the array `"plugins"` in the `.wp-env.json` file. For example, `"./plugins/my-example-plugin-64756b"`.
